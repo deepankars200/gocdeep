@@ -1,0 +1,3 @@
+.env
+.qodo
+resources/views/frontend/Partials/developmental_plans/collaboration-sent-table.blade.php

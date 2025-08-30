@@ -1,0 +1,2507 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Autism Knowledge and Resources | GodsOwnChild</title>
+    <meta name="description" content="Explore a wealth of Autism resources at GodsOwnChild. Our Autism knowledge hub offers expert articles, practical advice, and the latest research to support parents and care-givers of autistic children.">
+    <meta name="keywords" content="Autism resources, autism knowledge, autism articles, autism support, parents of autistic children, autism community, special needs parenting, autism research, autism advice">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="haG5bqER2b3gi34VTQGBHHa5WVUIWfDkAHiwoi0w">
+        <link rel="shortcut icon" href="https://godsownchild.com/img/favicon.ico" type="image/x-icon">
+    <!-- BOOTSTRAP CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/bootstrap.min.css">
+    <!-- OWL THEME DEFAULT CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/owl.theme.default.min.css">
+    <!-- OWL CAROUSEL CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/owl.carousel.min.css">
+    <!-- MAGNIFIC POPUP CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/magnific-popup.min.css">
+    <!-- ANIMATE CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/animate.css">
+    <!-- BOXICONS CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/boxicons.min.css">
+    <!-- FONT AWESOME CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/font-awesome.min.css">
+    <!-- FONT AWESOME 5 CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- Remixicon CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/remixicon.css">
+    <!-- NICE SELECT CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/nice-select.css">
+    <!-- ODOMETER CSS-->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/odometer.css">
+    <!-- Data Aos CSS-->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/aos.css">
+    <link rel="stylesheet" href="https://godsownchild.com/assets/css/snackbar.css">
+    <!-- STYLE CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/style.css">
+    
+    <!-- RESPONSIVE CSS -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/responsive.css">
+    <style>
+    /* Fix sidebar positioning to prevent header overlap */
+   
+    .dashboard-menu .menu-item {
+        transition: all 0.3s ease;
+        background: #fff;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        border: 1px solid #cdc9c9;
+    }
+    .dashboard-menu .menu-item:hover
+     {
+        background: #f8f9fa;
+        border-left: 3px solid #016fa9;
+    }
+    .dashboard-menu .menu-item a,
+    .dashboard-menu .menu-item .p-3 {
+        padding: 10px 15px !important;
+    }
+    .dashboard-menu .menu-item a:hover,
+    .dashboard-menu .menu-item .hover-primary:hover {
+        color: #016fa9 !important;
+    }
+    /* Make arrow icons less prominent */
+    .dashboard-menu .fa-chevron-down,
+    .dashboard-menu .fa-chevron-right {
+        font-size: 12px;
+        opacity: 0.6;
+    }
+    /* Fix submenu alignment */
+    .dashboard-menu .collapse {
+        padding-left: 15px;
+    }
+    .dashboard-menu .collapse a {
+        padding: 8px 10px !important;
+        margin-bottom: 5px;
+        border-radius: 4px;
+    }
+    .profile-card {
+        border: none; /* Remove border */
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .cursor-pointer {
+        cursor: pointer;
+    }
+    .border-4 {
+        border-width: 4px !important;
+        border-style: solid;
+    }
+    .fw-medium {
+        font-weight: 500;
+    }
+    .logout-btn {
+        background-color: #fff;
+        border: 1px solid #dc3545;
+        color: #dc3545;
+        border-radius: 8px;
+        padding: 10px;
+        transition: all 0.3s ease;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    .logout-btn:hover {
+        background-color: #dc3545;
+        color: #fff;
+    }
+    .logout-btn a {
+        color: inherit;
+        text-decoration: none;
+        display: block;
+        width: 100%;
+    }
+    /* Convert Track Order and Help Center to separate blue buttons */
+    .quick-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+        padding: 0;
+        background: none;
+    }
+    .quick-links a.btn-primary-action {
+        background-color: #016fa9;
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        padding: 12px 15px;
+        border-radius: 8px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .quick-links a.btn-primary-action:hover {
+        background-color: #015d8c;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .quick-links a.btn-primary-action i {
+        margin-right: 8px;
+        font-size: 16px;
+    }
+
+    .dashboard-card .dashboard-card-head .header-title h5 {
+        color: #fff;
+    }
+    
+    .health-records-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+    }
+    
+    .health-report-container {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 20px;
+        align-items: flex-start;
+    }
+    
+    .health-report-summary {
+        width: 30%;
+        background: white;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    
+    .report-date {
+        margin-top: 20px;
+        font-size: 13px;
+        color: #666;
+        text-align: center;
+    }
+    
+    .health-card {
+        background: white;
+        border-radius: 8px;
+        padding: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        transition: transform 0.2s, box-shadow 0.2s;
+        min-height: 120px;
+    }
+    
+    .health-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+    
+    .card-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 8px;
+    }
+    
+    .card-icon i {
+        font-size: 18px;
+    }
+    
+    .spo2-icon {
+        color: #e74c3c;
+    }
+    
+    .spo2-icon i {
+        content: "\f0e7";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+    }
+    
+    .card-content h4 {
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 6px;
+    }
+    
+    .card-value {
+        font-size: 18px;
+        font-weight: 600;
+        color: #333;
+    }
+    
+    .trend-up {
+        color: #4CAF50;
+        font-size: 13px;
+        margin-left: 8px;
+    }
+    
+    .trend-down {
+        color: #F44336;
+        font-size: 13px;
+        margin-left: 8px;
+    }
+
+    .table-noti-info .table-noti-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    background: #E6E8EE;
+    display: inline-flex
+;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-right: 10px;
+}
+
+.dashboard-card .dashboard-card-head {
+    background: #016fa9;
+    border-radius: 10px 10px 0 0;
+}
+
+.dashboard-card .dashboard-card-head .card-view-link a {
+    color: #fff;
+ 
+}
+
+.appointment-dash-card .card-btns a.btn-outline-primary {
+    border: 1px solid #016fa9;
+    color: #016fa9;
+    background-color: #fff !important;
+    margin-left: 14px;
+}
+
+.appointment-dash-card .card-btns a.btn-outline-primary:hover {
+    border: 1px solid #016fa9;
+    color: #016fa9;
+    background-color: #fff !important;
+    margin-left: 14px;
+}
+
+.btn.btn-primary-gradient {
+    background-color: #016fa9;
+    color: #FFF !important;
+ 
+}
+
+.nav-css .nav-item .nav-link.active {
+    background-color: #016fa9 !important;
+    color: #ffffff !important;
+    border-color: #016fa9 !important;
+}
+    </style>
+    <!-- flatpickr calender -->
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/libs/flatpickr/flatpickr.min.css">
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/libs/flatpickr/themes/airbnb.css">
+    
+    <link rel="stylesheet" href="https://godsownchild.com/assets-frontend/css/simple-notify.min.css">
+    <link rel="stylesheet" href="https://godsownchild.com/assets/libs/quill/quill.snow.css">
+    <link rel="stylesheet" href="https://godsownchild.com/assets/libs/filepond/filepond.min.css" type="text/css" />
+    <link rel="stylesheet"
+        href="https://godsownchild.com/assets/libs/filepond-plugin-image-preview/filepond-plugin-image-preview.min.css">
+</head>
+
+<body class="sticky-header">
+    <div class="preloader">
+        <div class="lds-ripple">
+            <div class="loader"></div>
+        </div>
+    </div>
+            <body class="sticky-header">
+
+    <!-- Start Preloader Area -->
+    <div class="preloader">
+        <div class="lds-ripple">
+            <div class="loader"></div>
+        </div>
+    </div>
+    <!-- End Preloader Area -->
+
+    <!-- Start Header Area -->
+    <header class="header main-header" style="margin-bottom: 0;">
+        <div id="main-sticky-placeholder"></div>
+        <div class="main-mainmenu">
+            <div class="container-fluid">
+                <div class="header-navbar">
+                    <div class="header-logo">
+                        <!-- <a href="index.php"><img src="assets/img/logo.png" alt="logo"></a> -->
+                        <a href="https://godsownchild.com"><img class="header-main-logo"
+                                src="https://godsownchild.com/assets-frontend/img/uplogobackground.png" alt="logo"></a>
+                    </div>
+                    <div class="header-main-nav">
+                        <!-- Start Mainmanu Nav -->
+                        <nav class="mainmenu-nav offcanvas" id="mobilemenu-popup">
+                            <div class="d-block d-lg-none">
+                                <div class="mobile-nav-header">
+                                    <div class="mobile-nav-logo">
+                                        <a href="https://godsownchild.com">
+                                            <img class="light-mode"
+                                                src="https://godsownchild.com/assets-frontend/img/uplogobackground.png"
+                                                alt="Site Logo">
+                                            <img class="dark-mode"
+                                                src="https://godsownchild.com/assets-frontend/img/uplogobackground.png"
+                                                alt="Site Logo">
+                                        </a>
+                                    </div>
+                                    <button class="mobile-menu-close" data-bs-dismiss="offcanvas"><i
+                                            class="fa fa-times"></i></button>
+                                </div>
+                            </div>
+                            <ul class="mainmenu">
+                                <li class="menu-item-has-children menu-item-open">
+                                    <a class="" href="javascript:void(0);">Know Autism</a>
+                                    <ul class="main-submenu">
+                                        <li><a target="_blank"
+                                                href="https://godsownchild.com/article/what-is-autism-spectrum-disorder">Autism
+                                                Spectrum Disorder</a></li>
+                                        <li><a target="_blank"
+                                                href="https://godsownchild.com/article/understanding-early-signs-and-symptoms-of-autism">Early
+                                                Signs and Diagnosis</a></li>
+                                        <li><a target="_blank"
+                                                href="https://godsownchild.com/article/exploring-effective-treatment-approaches-for-autism">Intervention
+                                                and Therapy Option</a></li>
+                                        <li><a target="_blank"
+                                                href="https://godsownchild.com/article/understanding-india%27s-autism-laws-and-rights">Autism
+                                                Laws and Rights</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children menu-item-open">
+                                    <a                                         href="javascript:void(0);">Knowledge</a>
+                                    <ul class="main-submenu">
+                                        <li><a href="https://godsownchild.com/all-article">Articles</a>
+                                        </li>
+                                        <li><a href="https://godsownchild.com/shorts">Daily
+                                                shorts</a></li>
+                                        <li><a href="https://godsownchild.com/info-graphics">Infographics</a>
+                                        </li>
+                                        <li><a href="https://godsownchild.com/listicles">Listicles</a>
+                                        </li>
+                                        <li><a href="https://godsownchild.com/contributors">Contributors</a>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <li class="menu-has-mega-menu hover-list-sensory"><a
+                                                                                href="https://godsownchild.com/coming-soon-page-p">Products</a>
+                                </li>
+                                <li class="">
+                                    <a                                         href="https://godsownchild.com/health-forum">Forum</a>
+                                </li>
+                                <li class="menu-item-open">
+                                    <a                                         href="https://godsownchild.com/events">Events</a>
+                                </li>
+                                <li class="menu-item-open">
+                                    <a                                         href="https://godsownchild.com/downloadables">Resources</a>
+                                </li>
+                                <li>
+                                    <div class="header-action position-relative cursor-pointer" onclick="openCart()">
+                                        <ul class="list-unstyled">
+                                            <li class="header-btn search">
+                                                <div class=" ">
+                                                    <span class="cart-pill "
+                                                        id="cartCounterText">0</span>
+                                                    <i class='bx bx-cart fs-3'></i>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </nav>
+                        <!-- End Mainmanu Nav -->
+                    </div>
+                    <div class="header-action">
+                        <ul class="list-unstyled">
+                            <li class="mobile-menu-btn sidemenu-btn d-lg-none d-block">
+                                <button class="btn-wrap btn-dark" data-bs-toggle="offcanvas"
+                                    data-bs-target="#mobilemenu-popup">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                                            <ul class="mainmenu">
+                            <li class="menu-item-has-children menu-item-has-children2 menu-item-open lejwfljfnl me-0">
+                                <input id="sign-in-btnlsan" type="submit"
+                                    value=Lalit style="background: #016fa9;">
+
+                                
+
+                                <ul class="main-submenu p-3">
+                                    <li class="d-flex justify-content-center align-items-center pad-a gap-3">
+                                        <img class="widthu-45"
+                                                                                    src="https://godsownchild.com/assets-frontend/img/user.jpg"                                             alt="">
+                                        <p class="w-600  userid-menu">Lalit Routray<br><span
+                                                class="fw-400 fs-13 py-2 text-muted">+918220041504</span>
+                                        </p>
+                                    </li>
+                                    <li><a href="https://godsownchild.com/user-dashboard">Dashboard</a></li>
+                                    <li><a href="https://godsownchild.com/user-order">My Order</a></li>
+                                    <li><a href="https://godsownchild.com/user-my-wishlist">My Wishlist</a></li>
+                                    <li><a href="https://godsownchild.com/user-mycoupon">Coupon</a></li>
+                                    <li class="bg-darks"><a href="https://godsownchild.com/user-logout-post">Logout</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                                    </div>
+            </div>
+        </div>
+    </header>
+    <!-- End Header Area -->
+    <script>
+        const openCart = () => {
+            window.location.href = "https://godsownchild.com/cart";
+        }
+    </script>
+    
+                    <div class="dashborad pt-4" style="background: linear-gradient(to bottom, #016fa9 0%, #016fa9 50px, rgba(1, 111, 169, 0.7) 100px, rgba(1, 111, 169, 0.3) 150px, white 200px);">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div
+                            class="col-md-6 col-lg-3 col-xl-3 card position-relative overflow-visible pb-4 dashborad-sidebar border-0 ps-0" style="margin-top:65px; padding-right:0">
+
+
+                            <div class="profile-card shadow-sm rounded-3 bg-white p-4 mb-4" style="border: 1px solid #eaeaea">
+                                <div class="text-center position-relative">
+                                    <img src="assets/img/team/team-8.jpg"
+                                        alt="User Image" class="rounded-circle border-4 border-white shadow" style="width: 120px; height: 120px; object-fit: cover;">
+                                    <span class="profile-img-edit position-absolute bg-white shadow-sm cursor-pointer" id="imageChangeModal" style="border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; bottom: 0; right: 0; transform: translate(10px, 0);">
+                                        <i class="fas fa-camera" style="color: #016fa9;"></i>
+                                    </span>
+                                </div>
+                                <div class="text-center mt-4">
+                                    <h3 class="fw-bold mb-1"><a href="#" class="text-decoration-none text-dark">Lalit Routray</a></h3>
+                                    <p style="color: #016fa9;" class="mb-2 fw-medium">Lorem ipsum dolor</p>
+                                    <p class="text-muted small"><i class="fas fa-calendar-alt me-2"></i>Member since • 11 mar, 2024</p>
+                                </div>
+                            </div>
+                            <ul class="nav flex-column mt-0 theiaStickySidebar">
+
+
+                                <div class="dashboard-menu">
+                                    <div class="menu-item active rounded-3 mb-3">
+                                        <a href="https://godsownchild.com/user-dashboard"
+                                            class="d-flex align-items-center text-decoration-none p-3">
+                                            <i class="fas fa-tachometer-alt me-3" style="color: #016fa9;"></i>
+                                            <span class="fw-medium text-dark" >My Dashboard</span>
+                                        </a>
+                                    </div>
+
+
+                                    <div class="menu-item rounded-3 mb-3">
+                                        <a href="https://godsownchild.com/user-order"
+                                            class="d-flex align-items-center justify-content-between text-decoration-none p-3">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fas fa-shopping-bag me-3" style="color: #016fa9;"></i>
+                                                <span class="fw-medium text-dark">My Orders</span>
+                                            </div>
+                                            <i class="fas fa-chevron-right text-muted"></i>
+                                        </a>
+                                    </div>
+
+
+                                    <div class="menu-item rounded-3 mb-3">
+                                        <div class="p-3 cursor-pointer" data-toggle="collapse" data-target="#eventCollapse"
+                                            aria-expanded="false" aria-controls="eventCollapse">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <i class="fas fa-calendar-alt me-3" style="color: #016fa9;"></i>
+                                                    <span class="fw-medium text-dark">Events</span>
+                                                </div>
+                                                <i class="fas fa-chevron-down text-muted"></i>
+                                            </div>
+                                        </div>
+                                        <div class="collapse" id="eventCollapse">
+                                            <div class="ps-5 py-2">
+                                                <a href="https://godsownchild.com/events/event-lists"
+                                                    class="d-flex align-items-center text-decoration-none mb-2 text-muted hover-primary"
+                                                    onclick="event.stopPropagation()">
+                                                    <i class="fas fa-circle me-2" style="font-size: 6px; color: #016fa9;"></i>
+                                                    <span>Hosting</span>
+                                                </a>
+                                                <a href="https://godsownchild.com/events/setting-events"
+                                                    class="d-flex align-items-center text-decoration-none text-muted hover-primary"
+                                                    onclick="event.stopPropagation()">
+                                                    <i class="fas fa-circle me-2" style="font-size: 6px; color: #016fa9;"></i>
+                                                    <span>Event Settings</span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="menu-item rounded-3 mb-3">
+                                        <div class="p-3 cursor-pointer" data-toggle="collapse" data-target="#accountSettingsCollapse"
+                                            aria-expanded="false" aria-controls="accountSettingsCollapse">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <i class="fas fa-cog me-3" style="color: #016fa9;"></i>
+                                                    <span class="fw-medium text-dark">Account Settings</span>
+                                                </div>
+                                                <i class="fas fa-chevron-down text-muted"></i>
+                                            </div>
+                                        </div>
+                                        <div class="collapse "
+                                            id="accountSettingsCollapse">
+                                            <a href="https://godsownchild.com/user-profile"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2"
+                                                onclick="event.stopPropagation()">
+                                                Profile Information
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-manage-address"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                Manage Addresses
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-pancard-details"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                PAN Card Information
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                    <div class="menu-item rounded-3 mb-3 cursor-pointer collapsed"
+                                        data-toggle="collapse" data-target="#giftcardSettingsCollapse"
+                                        aria-expanded="false"
+                                        aria-controls="giftcardSettingsCollapse">
+                                        <div class="p-3 cursor-pointer">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <i class="fas fa-credit-card me-3" style="color: #016fa9;"></i>
+                                                    <span class="fw-medium text-dark">Payments</span>
+                                                </div>
+                                                <i class="fas fa-chevron-down text-muted"></i>
+                                            </div>
+                                        </div>
+
+                                        <div class="collapse "
+                                            id="giftcardSettingsCollapse">
+                                            <a href="https://godsownchild.com/user-giftcard"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2"
+                                                onclick="event.stopPropagation()">
+                                                Gift Cards
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-upi-details"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                Saved UPI
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-saved-cards"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                Saved Cards
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+
+                                        </div>
+                                    </div>
+
+
+
+
+                                    <div class="menu-item rounded-3 mb-3 cursor-pointer collapsed"
+                                        data-toggle="collapse" data-target="#mystuffSettingsCollapse"
+                                        aria-expanded="false"
+                                        aria-controls="mystuffSettingsCollapse">
+                                        <div class="p-3 cursor-pointer">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <i class="fas fa-folder-open me-3" style="color: #016fa9;"></i>
+                                                    <span class="fw-medium text-dark">My Stuff</span>
+                                                </div>
+                                                <i class="fas fa-chevron-down text-muted"></i>
+                                            </div>
+                                        </div>
+                                        <div class="collapse"
+                                            id="mystuffSettingsCollapse">
+                                            <a href="https://godsownchild.com/user-mycoupon"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2"
+                                                onclick="event.stopPropagation()">
+                                                My Coupons
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-review-rating"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                My Reviews &amp; Ratings
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-notification"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                All Notifications
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-stories"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                All Stories
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-my-wishlist"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                My Wishlist
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-mycomments"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                My Comment
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                            <a href="https://godsownchild.com/user-my-article"
+                                                class="d-flex justify-content-between align-items-center text-decoration-none text-dark p-2 mt-2"
+                                                onclick="event.stopPropagation()">
+                                                My Articles
+                                                <i class="fa fa-long-arrow-right text-end text-muted me-3 fs-5"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+
+
+
+
+
+                                    <div class="logout-btn">
+                                        <a href="https://godsownchild.com/user-logout-post" class="d-flex justify-content-center align-items-center">
+                                            <i class="fas fa-sign-out-alt me-2"></i> <strong>Logout</strong>
+                                        </a>
+                                    </div>
+
+                                    <div class="quick-links">
+                                        <a href="#" class="btn-primary-action"><i class="fas fa-truck me-1"></i> Track Order</a>
+                                        <a href="#" class="btn-primary-action"><i class="fas fa-question-circle me-1"></i> Help Center</a>
+                                    </div>
+                                    <!--  -->
+                                </div>
+                            </ul>
+                        </div>
+                        <div class="col-lg-9 col-md-6 col-xl-9 pe-0 order-lg-1 order-0">
+                            
+    <div class="page-content">
+        <div class="d-flex align-items-center justify-content-between   mb-3">
+            <h1 class="mb-0" style="color:#fff">My Dashboard</h1>
+            <div class=" ps-0">
+                <div class="page-info-rank  ">
+                    <a href="https://godsownchild.com" class=" text-decoration-none"  style="color:#fff">Home</a>
+                    <a class=" text-decoration-none" href="#"  style="color:#fff">My Dashboard</a>
+        
+                </div>
+            </div>
+        </div>
+        <div class="my-dashboard-content row" style="margin-top:32px">
+            <div class="col-12 px-0 mb-4">
+                <div class="greeting-banner w-100 text-start  my-auto" style="height:180px">
+                    <div class="greeting-heading">
+                        <h1><span class="text-black">Good Morning !</span> <span class="">Williams Sarah</span></h1>
+                        <p class="text-gray">Have a nice day at work</p>
+                    </div>
+                    <img class="greeting-banner-img1" src="https://godsownchild.com/assets-frontend/img/bg-img-01.png" alt="">
+                </div>
+            </div>
+            <div class="col-xl-8 d-flex ps-0">
+                <div class="dashboard-card w-100">
+                    <div class="dashboard-card-head">
+                        <div class="header-title">
+                            <h5>Health Records</h5>
+                        </div>
+                    </div>
+                    <div class="dashboard-card-body">
+                        <div class="health-records-grid">
+                            <div class="health-card">
+                                <div class="card-icon" style="background-color: #fff5f5;">
+                                    <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h4>Heart Rate</h4>
+                                    <div class="card-value">
+                                        <span>140 Bpm</span>
+                                        <span class="trend-up">+2%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="health-card">
+                                <div class="card-icon" style="background-color: #fff8e6;">
+                                    <i class="fas fa-thermometer-half" style="color: #ffa502;"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h4>Body Temperature</h4>
+                                    <div class="card-value">
+                                        <span>37.5°C</span>
+                                        
+                                    </div>
+                                   
+                                </div>
+                            </div>
+                            <div class="health-card">
+                                <div class="card-icon" style="background-color: #f0f8ff;">
+                                    <i class="fas fa-plus-square" style="color: #016fa9;"></i>
+                                </div>
+
+                                <div class="card-content">
+                                    <h4>Glucose Level</h4>
+                                    <div class="card-value">
+                                        <span>70 - 90</span>
+                                        <span class="trend-up">6%</span>
+                                    </div>
+                                   
+                                </div>
+                               
+                                    </div>
+                                    <div class="health-card">
+                                        <div class="card-icon" style="background-color: #f0f8ff;">
+                                            <i class="fas fa-compress" style="color: #00902e;"></i>
+                                        </div>
+                                        <div class="card-content">
+                                            <h4>Blood Pressure</h4>
+                                            <h3>100 mg/dl<sup> 2%</sup></h3>
+                                                </div>
+                                            </div>    
+                                            <div class="health-card">
+                                                <div class="card-icon" style="background-color: #f0f8ff;">
+                                                    <i class="fas fa-user-plus" style="color: #82004e;"></i>
+                                                </div>
+                                                <div class="card-content">
+                                                    <h4>BMI</h4>
+                                                    <h3>20.1 kg/m2</h3>
+                                                        </div>
+                                                    </div> 
+                                 
+                                 
+
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+            <div class="col-md-12 ps-2">
+                <div class="book-appointment-head" style="background: #e64d25;">
+                    <h3><span>Book a new</span>Appointment</h3>
+                    <span class="add-icon"><a href="/react/template/patient/dashboard"><i class="fa fa-plus-circle"></i></a></span>
+                </div>
+            </div>
+</div>
+            <div class="row">
+    <div class="col-md-6 pe-2">
+        <div class="favourites-dashboard w-100">
+            <div class="dashboard-card w-100">
+                <div class="dashboard-card-head">
+                    <div class="header-title">
+                        <h5>Favourites</h5>
+                    </div>
+                    <div class="card-view-link"><a href="/react/template/patient/favourites">View All</a></div>
+                </div>
+                <div class="dashboard-card-body">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th style="text-align: center;">Doctor</th>
+                                <th style="text-align: center;">Specialization</th>
+                                <th style="text-align: center;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="text-align: center; vertical-align:middle">
+                                    <div class="doctor-info-profile">
+                                        <a class="table-avatar" href="/react/template/patient/dashboard">
+                                            <img alt="Img" src="https://godsownchild.com/assets/images/users/avatar-1.jpg" style="width: 40px; height: 40px; border-radius: 50%;">
+                                        </a>
+                                        <div class="doctor-name-info">
+                                            <h5><a href="/react/template/patient/dashboard" style="font-weight:normal; font-size: 14px;">Dr. Edalin</a></h5>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td style="text-align: center; vertical-align:middle">Endodontists</td>
+                                <td style="text-align: center; vertical-align:middle"><a class="cal-plus-icon" href="/react/template/patient/dashboard"><i class="fa fa-calendar"></i></a></td>
+                            </tr>
+                            <tr>
+                              <td style="text-align: center; vertical-align:middle">
+                                    <div class="doctor-info-profile">
+                                        <a class="table-avatar" href="/react/template/patient/dashboard">
+                                            <img alt="Img" src="https://godsownchild.com/assets/images/users/avatar-1.jpg" style="width: 40px; height: 40px; border-radius: 50%;">
+                                        </a>
+                                        <div class="doctor-name-info">
+                                            <h5><a href="/react/template/patient/dashboard"  style="font-weight:normal; font-size: 14px;">Dr. Maloney</a></h5>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td style="text-align: center; vertical-align:middle">Cardiologist</td>
+                                <td style="text-align: center; vertical-align:middle"><a class="cal-plus-icon" href="/react/template/patient/dashboard"><i class="fa fa-calendar"></i></a></td>
+                            </tr>
+                            <tr>
+                              <td style="text-align: center; vertical-align:middle">
+                                    <div class="doctor-info-profile">
+                                        <a class="table-avatar" href="/react/template/patient/dashboard">
+                                            <img alt="Img" src="https://godsownchild.com/assets/images/users/avatar-1.jpg" style="width: 40px; height: 40px; border-radius: 50%;">
+                                        </a>
+                                        <div class="doctor-name-info">
+                                            <h5><a href="/react/template/patient/dashboard"  style="font-weight:normal; font-size: 14px;">Dr. Wayne</a></h5>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td style="text-align: center; vertical-align:middle">Dental Specialist</td>
+                                <td style="text-align: center; vertical-align:middle"><a class="cal-plus-icon" href="/react/template/patient/dashboard"><i class="fa fa-calendar"></i></a></td>
+                            </tr>
+                            <tr>
+                              <td style="text-align: center; vertical-align:middle">
+                                    <div class="doctor-info-profile">
+                                        <a class="table-avatar" href="/react/template/patient/dashboard">
+                                            <img alt="Img" src="https://godsownchild.com/assets/images/users/avatar-1.jpg" style="width: 40px; height: 40px; border-radius: 50%;">
+                                        </a>
+                                        <div class="doctor-name-info">
+                                            <h5><a href="/react/template/patient/dashboard"  style="font-weight:normal; font-size: 14px;">Dr. Wayne</a></h5>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td style="text-align: center; vertical-align:middle">Dental Specialist</td>
+                                <td style="text-align: center; vertical-align:middle"><a class="cal-plus-icon" href="/react/template/patient/dashboard"><i class="fa fa-calendar"></i></a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 pe-2">
+        <div class="dashboard-card dashboard-slider w-100">
+            <div class="dashboard-card-head">
+                <div class="header-title">
+                    <h5>Appointment</h5>
+                </div>
+               
+            </div>
+            <div class="dashboard-card-body">
+                <div class="apponiment-dates">
+
+                    <div class="appointment-dash-card mt-0">
+                        <div class="doctor-fav-list">
+                            <div class="doctor-info-profile"><a class="table-avatar"
+                                    href="/react/template/patient/dashboard"><img alt="Img"
+                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"></a>
+                                <div class="doctor-name-info">
+                                    <h5><a href="/react/template/patient/dashboard">Dr.Edalin Hendry</a></h5>
+                                    <span>Dentist</span>
+                                </div>
+                            </div><a class="cal-plus-icon" href="/react/template/patient/dashboard"><i
+                                    class="fa fa-hospital-o"></i></a>
+                        </div>
+                        <div class="date-time">
+                            <p><i class="fa fa-clock-o"></i>21 Mar 2025 - 10:30 PM </p>
+                        </div>
+                        <div class="card-btns"><a class="btn btn-gray"
+                                href="/react/template/patient/patient-chat"><i
+                                    class="fa fa-comment-o"></i>Chat Now</a><a class="btn btn-outline-primary"
+                                href="/react/template/patient/patient-appointments"><i
+                                    class="fa fa-calendar-check-o" style="color: #016fa9;"></i>Attend</a></div>
+                    </div>
+                    <div class="appointment-dash-card">
+                        <div class="doctor-fav-list">
+                            <div class="doctor-info-profile"><a class="table-avatar"
+                                    href="/react/template/patient/dashboard"><img alt="Img"
+                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"></a>
+                                <div class="doctor-name-info">
+                                    <h5><a href="/react/template/patient/dashboard">Dr.Juliet Gabriel</a></h5>
+                                    <span>Cardiologist</span>
+                                </div>
+                            </div><a class="cal-plus-icon" href="/react/template/patient/dashboard"><i
+                                    class="fa fa-video-camera"></i></a>
+                        </div>
+                        <div class="date-time">
+                            <p><i class="fa fa-clock-o"></i>22 Mar 2025 - 10:30 PM</p>
+                        </div>
+                        <div class="card-btns"><a class="btn btn-gray"
+                                href="/react/template/patient/patient-chat"><i
+                                    class="fa fa-comment-o"></i>Chat Now</a><a class="btn btn-outline-primary"
+                                href="/react/template/patient/patient-appointments"><i
+                                    class="fa fa-calendar-check-o" style="color: #016fa9;"></i>Attend</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+            <div class="col-xl-5 d-flex ps-0">
+                <div class="dashboard-main-col w-100">
+                   
+                    <div class="dashboard-card w-100">
+                        <div class="dashboard-card-head">
+                            <div class="header-title">
+                                <h5>Notifications</h5>
+                            </div>
+                            <div class="card-view-link"><a href="/react/template/patient/dashboard">View All</a></div>
+                        </div>
+                        <div class="dashboard-card-body">
+                            <div class="table-responsive">
+                                <table class="table dashboard-table">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon color-violet"><i class="fa fa-bell"></i>
+                                                    </div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">Booking Confirmed
+                                                                on <span> 21 Mar 2025 </span> 10:30 AM</a> - <span
+                                                                class="message-time">Just Now</span></h6>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon" style="color: #016fa9;"><i class="fa fa-star"></i>
+                                                    </div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">You have a <span>
+                                                                    New </span> Review for your Appointment </a> - <span
+                                                                    class="message-time">5 Days ago</span></h6>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon" style="color: #016fa9;"><i class="fa fa-star"></i>
+                                                    </div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">You have a <span>
+                                                                    New </span> Review for your Appointment </a> - <span
+                                                                    class="message-time">5 Days ago</span></h6>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon" style="color: #016fa9;"><i class="fa fa-star"></i>
+                                                    </div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">You have a <span>
+                                                                    New </span> Review for your Appointment </a> - <span
+                                                                    class="message-time">5 Days ago</span></h6>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon color-red"><i
+                                                            class="fa fa-calendar-check-o"></i></div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">You have
+                                                                Appointment with <span> Ahmed </span> by 01:20 PM </a> - <span class="message-time">12:55 PM</span></h6>
+                                                        
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon color-yellow"><i class="fa fa-money"></i>
+                                                    </div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">Sent an amount of
+                                                                <span> $200 </span> for an Appointment by 01:20 PM </a> - <span class="message-time">2 Days ago</span></h6>
+                                                        
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="table-noti-info">
+                                                    <div class="table-noti-icon color-yellow"><i class="fa fa-money"></i>
+                                                    </div>
+                                                    <div class="table-noti-message">
+                                                        <h6><a href="/react/template/patient/dashboard">Sent an amount of
+                                                                <span> $200 </span> for an Appointment by 01:20 PM </a> - <span class="message-time">2 Days ago</span></h6>
+                                                        
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-7 d-flex pe-0">
+                <div class="dashboard-main-col w-100">
+                 
+                    <div class="dashboard-card dashboard-slider flex-fill">
+                        <div class="dashboard-card-head">
+                            <div class="header-title">
+                                <h5>Past Appointments</h5>
+                            </div>
+                            <div class="card-view-link d-flex gap-4">
+                                <div class="arrow cursor-pointer px-2" id="prev"><i class="fa fa-chevron-left" style="color:#fff"></i>
+                                </div>
+                                <div class="arrow cursor-pointer px-2" id="next"><i class="fa fa-chevron-right" style="color:#fff"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dashboard-card-body">
+                            <section>
+                                <div id="cCarousel">
+
+
+                                    <div id="carousel-vp">
+                                        <div id="cCarousel-inner">
+
+                                            <article class="cCarousel-item">
+
+                                                <div class="appointment-dash-card past-appointment mt-0 w-100">
+                                                    <div class="doctor-fav-list">
+                                                        <div class="doctor-info-profile">
+                                                            <a href="#" class="table-avatar">
+                                                                <img src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                    alt="Img">
+                                                            </a>
+                                                            <div class="doctor-name-info">
+                                                                <h5><a href="#">Dr.Edalin Hendry</a></h5>
+                                                                <span>Dental Specialist</span>
+                                                            </div>
+                                                        </div>
+                                                        <span class="bg-orange badge" style="background: #016fa9;"><i
+                                                                class="isax isax-video5 me-1"></i>30 Min</span>
+                                                    </div>
+                                                    <div class="appointment-date-info">
+                                                        <h6>Thursday, Mar 2024</h6>
+                                                        <ul>
+                                                            <li>
+                                                                <span><i class="isax isax-clock5"></i></span>Time : 04:00
+                                                                PM - 04:30 PM (30 Min)
+                                                            </li>
+                                                            <li>
+                                                                <span><i class="isax isax-location5"></i></span>Newyork,
+                                                                United States
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="card-btns mt-3">
+                                                        <a href="patient-appointments.html"
+                                                            class="btn btn-md btn-outline-primary ms-0 me-3 ">Reschedule</a>
+                                                        <a href="patient-appointment-details.html"
+                                                            class="btn btn-md btn-primary-gradient ">View
+                                                            Details</a>
+                                                    </div>
+                                                </div>
+                                            </article>
+
+                                            <article class="cCarousel-item">
+
+                                                <div class="appointment-dash-card past-appointment mt-0 w-100">
+                                                    <div class="doctor-fav-list">
+                                                        <div class="doctor-info-profile">
+                                                            <a href="#" class="table-avatar">
+                                                                <img src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                    alt="Img">
+                                                            </a>
+                                                            <div class="doctor-name-info">
+                                                                <h5><a href="#">Dr.Edalin Hendry</a></h5>
+                                                                <span>Dental Specialist</span>
+                                                            </div>
+                                                        </div>
+                                                        <span class="bg-orange badge" style="background: #016fa9;"><i
+                                                                class="isax isax-video5 me-1"></i>30 Min</span>
+                                                    </div>
+                                                    <div class="appointment-date-info">
+                                                        <h6>Thursday, Mar 2024</h6>
+                                                        <ul>
+                                                            <li>
+                                                                <span><i class="isax isax-clock5"></i></span>Time : 04:00
+                                                                PM - 04:30 PM (30 Min)
+                                                            </li>
+                                                            <li>
+                                                                <span><i class="isax isax-location5"></i></span>Newyork,
+                                                                United States
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="card-btns mt-3">
+                                                        <a href="patient-appointments.html"
+                                                            class="btn btn-md btn-outline-primary ms-0 me-3 ">Reschedule</a>
+                                                        <a href="patient-appointment-details.html"
+                                                            class="btn btn-md btn-primary-gradient ">View
+                                                            Details</a>
+                                                    </div>
+                                                </div>
+                                            </article>
+
+                                            <article class="cCarousel-item">
+
+                                                <div class="appointment-dash-card past-appointment mt-0 w-100">
+                                                    <div class="doctor-fav-list">
+                                                        <div class="doctor-info-profile">
+                                                            <a href="#" class="table-avatar">
+                                                                <img
+                                                                    src="https://godsownchild.com/assets/images/users/avatar-1.jpg">
+                                                            </a>
+                                                            <div class="doctor-name-info">
+                                                                <h5><a href="#">Dr.Edalin Hendry</a></h5>
+                                                                <span>Dental Specialist</span>
+                                                            </div>
+                                                        </div>
+                                                        <span class="bg-orange badge" style="background: #016fa9;"><i
+                                                                class="isax isax-video5 me-1"></i>30 Min</span>
+                                                    </div>
+                                                    <div class="appointment-date-info">
+                                                        <h6>Thursday, Mar 2024</h6>
+                                                        <ul>
+                                                            <li>
+                                                                <span><i class="isax isax-clock5"></i></span>Time : 04:00
+                                                                PM - 04:30 PM (30 Min)
+                                                            </li>
+                                                            <li>
+                                                                <span><i class="isax isax-location5"></i></span>Newyork,
+                                                                United States
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="card-btns mt-3">
+                                                        <a href="patient-appointments.html"
+                                                            class="btn btn-md btn-outline-primary ms-0 me-3 ">Reschedule</a>
+                                                        <a href="patient-appointment-details.html"
+                                                            class="btn btn-md btn-primary-gradient ">View
+                                                            Details</a>
+                                                    </div>
+                                                </div>
+                                            </article>
+
+                                            <article class="cCarousel-item">
+
+                                                <div class="appointment-dash-card past-appointment mt-0 w-100">
+                                                    <div class="doctor-fav-list">
+                                                        <div class="doctor-info-profile">
+                                                            <a href="#" class="table-avatar">
+                                                                <img src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                    alt="Img">
+                                                            </a>
+                                                            <div class="doctor-name-info">
+                                                                <h5><a href="#">Dr.Edalin Hendry</a></h5>
+                                                                <span>Dental Specialist</span>
+                                                            </div>
+                                                        </div>
+                                                        <span class="bg-orange badge" style="background: #016fa9;"><i
+                                                                class="isax isax-video5 me-1"></i>30 Min</span>
+                                                    </div>
+                                                    <div class="appointment-date-info">
+                                                        <h6>Thursday, Mar 2024</h6>
+                                                        <ul>
+                                                            <li>
+                                                                <span><i class="isax isax-clock5"></i></span>Time : 04:00
+                                                                PM - 04:30 PM (30 Min)
+                                                            </li>
+                                                            <li>
+                                                                <span><i class="isax isax-location5"></i></span>Newyork,
+                                                                United States
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="card-btns mt-3">
+                                                        <a href="patient-appointments.html"
+                                                            class="btn btn-md btn-outline-primary ms-0 me-3 ">Reschedule</a>
+                                                        <a href="patient-appointment-details.html"
+                                                            class="btn btn-md btn-primary-gradient ">View
+                                                            Details</a>
+                                                    </div>
+                                                </div>
+                                            </article>
+
+                                            <article class="cCarousel-item">
+
+                                                <div class="appointment-dash-card past-appointment mt-0 w-100">
+                                                    <div class="doctor-fav-list">
+                                                        <div class="doctor-info-profile">
+                                                            <a href="#" class="table-avatar">
+                                                                <img src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                    alt="Img">
+                                                            </a>
+                                                            <div class="doctor-name-info">
+                                                                <h5><a href="#">Dr.Edalin Hendry</a></h5>
+                                                                <span>Dental Specialist</span>
+                                                            </div>
+                                                        </div>
+                                                        <span class="bg-orange badge" style="background: #016fa9;"><i
+                                                                class="isax isax-video5 me-1"></i>30 Min</span>
+                                                    </div>
+                                                    <div class="appointment-date-info">
+                                                        <h6>Thursday, Mar 2024</h6>
+                                                        <ul>
+                                                            <li>
+                                                                <span><i class="isax isax-clock5"></i></span>Time : 04:00
+                                                                PM - 04:30 PM (30 Min)
+                                                            </li>
+                                                            <li>
+                                                                <span><i class="isax isax-location5"></i></span>Newyork,
+                                                                United States
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="card-btns mt-3">
+                                                        <a href="patient-appointments.html"
+                                                            class="btn btn-md btn-outline-primary ms-0 me-3 ">Reschedule</a>
+                                                        <a href="patient-appointment-details.html"
+                                                            class="btn btn-md btn-primary-gradient ">View
+                                                            Details</a>
+                                                    </div>
+                                                </div>
+                                            </article>
+
+                                            <article class="cCarousel-item">
+
+                                                <div class="appointment-dash-card past-appointment mt-0 w-100">
+                                                    <div class="doctor-fav-list">
+                                                        <div class="doctor-info-profile">
+                                                            <a href="#" class="table-avatar">
+                                                                <img src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                    alt="Img">
+                                                            </a>
+                                                            <div class="doctor-name-info">
+                                                                <h5><a href="#">Dr.Edalin Hendry</a></h5>
+                                                                <span>Dental Specialist</span>
+                                                            </div>
+                                                        </div>
+                                                        <span class="bg-orange badge" style="background: #016fa9;"><i
+                                                                class="isax isax-video5 me-1"></i>30 Min</span>
+                                                    </div>
+                                                    <div class="appointment-date-info">
+                                                        <h6>Thursday, Mar 2024</h6>
+                                                        <ul>
+                                                            <li>
+                                                                <span><i class="isax isax-clock5"></i></span>Time : 04:00
+                                                                PM - 04:30 PM (30 Min)
+                                                            </li>
+                                                            <li>
+                                                                <span><i class="isax isax-location5"></i></span>Newyork,
+                                                                United States
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="card-btns mt-3">
+                                                        <a href="patient-appointments.html"
+                                                            class="btn btn-md btn-outline-primary ms-0 me-3 ">Reschedule</a>
+                                                        <a href="patient-appointment-details.html"
+                                                            class="btn btn-md btn-primary-gradient ">View
+                                                            Details</a>
+                                                    </div>
+                                                </div>
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="dashboard-card w-100">
+                        <div class="dashboard-card-head">
+                            <div class="header-title">
+                                <h5>Dependant</h5>
+                            </div>
+                            <div class="card-view-link"><a class="add-new" data-bs-toggle="modal"
+                                    data-bs-target="#add_dependent" href="/react/template/patient/dashboard" style="color:#fff"><i
+                                        class="fa fa-plus-circle me-2"></i>Add New</a><a
+                                    href="/react/template/patient/dependent">View All</a></div>
+                        </div>
+                        <div class="dashboard-card-body">
+                            <div class="doctor-fav-list">
+                                <div class="doctor-info-profile"><a class="table-avatar"
+                                        href="/react/template/patient/dashboard"><img alt="Img"
+                                            src="https://godsownchild.com/assets/images/users/avatar-1.jpg"></a>
+                                    <div class="doctor-name-info">
+                                        <h5><a href="/react/template/patient/dashboard">Laura</a></h5><span>Mother - 58
+                                            years 20 days</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center"><a class="cal-plus-icon me-2"
+                                        href="/react/template/patient/dashboard"><i class=" fa fa-calendar"></i></a><a
+                                        class="cal-plus-icon" href="/react/template/patient/dependent"><i
+                                            class="fa fa-eye"></i></a>
+                                </div>
+                            </div>
+                            <div class="doctor-fav-list">
+                                <div class="doctor-info-profile"><a class="table-avatar"
+                                        href="/react/template/patient/dashboard"><img alt="Img"
+                                            src="https://godsownchild.com/assets/images/users/avatar-1.jpg"></a>
+                                    <div class="doctor-name-info">
+                                        <h5><a href="/react/template/patient/dashboard">Mathew</a></h5><span>Father - 59
+                                            years 15 days</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center"><a class="cal-plus-icon me-2"
+                                        href="/react/template/patient/dashboard"><i class=" fa fa-calendar"></i></a><a
+                                        class="cal-plus-icon" href="/react/template/patient/dependent"><i
+                                            class="fa fa-eye"></i></a>
+                                </div>
+                            </div>
+                            <div class="doctor-fav-list">
+                                <div class="doctor-info-profile"><a class="table-avatar"
+                                        href="/react/template/patient/dashboard"><img alt="Img"
+                                            src="https://godsownchild.com/assets/images/users/avatar-1.jpg"></a>
+                                    <div class="doctor-name-info">
+                                        <h5><a href="/react/template/patient/dashboard">Mathew</a></h5><span>Father - 59
+                                            years 15 days</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center"><a class="cal-plus-icon me-2"
+                                        href="/react/template/patient/dashboard"><i class=" fa fa-calendar"></i></a><a
+                                        class="cal-plus-icon" href="/react/template/patient/dependent"><i
+                                            class="fa fa-eye"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-12 d-flex px-0">
+                <div class="dashboard-card w-100">
+                    <div class="dashboard-card-head">
+                        <div class="header-title">
+                            <h5>Reports</h5>
+                        </div>
+                    </div>
+                    <div class="dashboard-card-body">
+                        <div class="account-detail-table">
+                            <!-- Tab Menu -->
+                            <nav class="patient-dash-tab nav-css border-0 pb-0">
+                                <ul class="nav nav-tabs-bottom" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link active" href="#appoint-tab" data-bs-toggle="tab"
+                                            aria-selected="true" role="tab">Appointments</a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link" href="#medical-tab" data-bs-toggle="tab"
+                                            aria-selected="false" tabindex="-1" role="tab">Medical Records</a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link" href="#prsc-tab" data-bs-toggle="tab" aria-selected="false"
+                                            tabindex="-1" role="tab">Prescriptions</a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link" href="#invoice-tab" data-bs-toggle="tab"
+                                            aria-selected="false" tabindex="-1" role="tab">Invoices</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                            <!-- /Tab Menu -->
+
+                            <!-- Tab Content -->
+                            <div class="tab-content pt-0">
+
+                                <!-- Appointments Tab -->
+                                <div id="appoint-tab" class="tab-pane fade show active" role="tabpanel">
+                                    <div class="custom-new-table">
+                                        <div class="table-responsive">
+                                            <table class="table table-hover table-center mb-0">
+                                                <thead>
+                                                    <tr>
+                                                        <th>ID</th>
+                                                        <th>Doctor</th>
+                                                        <th>Date</th>
+                                                        <th>Type</th>
+                                                        <th>Status</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>
+                                                            <a href="javascript:void(0);"><span
+                                                                    class="link-primary">#AP1236</span></a>
+                                                        </td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Dr. Robert Womack</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>21 Mar 2024, 10:30 AM</td>
+                                                        <td>Video call</td>
+                                                        <td>
+                                                            <span
+                                                                class="badge badge-xs p-2 badge-soft-purple inline-flex align-items-center"><i
+                                                                    class="fa fa-circle me-1 fs-7"></i>Upcoming</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            <a href="javascript:void(0);"><span
+                                                                    class="link-primary">#AP3656</span></a>
+                                                        </td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Dr. Patricia Cassidy</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>28 Mar 2024, 11:40 AM</td>
+                                                        <td>Clinic Visit</td>
+                                                        <td>
+                                                            <span
+                                                                class="badge badge-xs p-2 badge-soft-purple inline-flex align-items-center"><i
+                                                                    class="fa fa-circle me-1 fs-7"></i>Completed</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            <a href="javascript:void(0);"><span
+                                                                    class="link-primary">#AP1246</span></a>
+                                                        </td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Dr. Kevin Evans</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>02 Apr 2024, 09:20 AM</td>
+                                                        <td>Audio Call</td>
+                                                        <td>
+                                                            <span
+                                                                class="badge badge-xs p-2 badge-soft-success inline-flex align-items-center"><i
+                                                                    class="fa fa-circle me-1 fs-7"></i>Completed</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            <a href="javascript:void(0);"><span
+                                                                    class="link-primary">#AP6985</span></a>
+                                                        </td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Dr. Lisa Keating</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>15 Apr 2024, 04:10 PM</td>
+                                                        <td>Clinic Visit</td>
+                                                        <td>
+                                                            <span
+                                                                class="badge badge-xs p-2 badge-soft-danger inline-flex align-items-center"><i
+                                                                    class="fa fa-circle me-1 fs-7"></i>Cancelled</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            <a href="javascript:void(0);"><span
+                                                                    class="link-primary">#AP3659</span></a>
+                                                        </td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Dr. John Hammer</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>10 May 2024, 06:00 PM</td>
+                                                        <td>Video Call</td>
+                                                        <td>
+                                                            <span
+                                                                class="badge badge-xs p-2 badge-soft-purple inline-flex align-items-center"><i
+                                                                    class="fa fa-circle me-1 fs-7"></i>Upcoming</span>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /Appointments Tab -->
+
+                                <!-- Medical Records Tab -->
+                                <div class="tab-pane fade" id="medical-tab" role="tabpanel">
+                                    <div class="custom-table">
+                                        <div class="table-responsive">
+                                            <table class="table table-center mb-0">
+                                                <thead>
+                                                    <tr>
+                                                        <th>ID</th>
+                                                        <th>Name</th>
+                                                        <th>Date</th>
+                                                        <th>Record For</th>
+                                                        <th>Comments</th>
+                                                        <th>Action</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td><a href="javascript:void(0);" class="link-primary">#MR1236</a>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="lab-icon">Electro
+                                                                cardiography</a>
+                                                        </td>
+                                                        <td>24 Mar 2024</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="paitent-details.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-3.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="paitent-details.html">Hendrita Clark</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>Take Good Rest</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_report">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="javascript:void(0);" class="link-primary">#MR3656</a>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="lab-icon">Complete Blood
+                                                                Count</a>
+                                                        </td>
+                                                        <td>10 Apr 2024</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="paitent-details.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-2.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="paitent-details.html">Laura Stewart</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>Stable, no change</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_report">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="javascript:void(0);" class="link-primary">#MR1246</a>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="lab-icon">Blood Glucose
+                                                                Test</a>
+                                                        </td>
+                                                        <td>19 Apr 2024</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="paitent-details.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-2.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="paitent-details.html">Mathew Charles&nbsp;</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>All Clear</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_report">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="javascript:void(0);" class="link-primary">#MR6985</a>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="lab-icon">Liver Function
+                                                                Tests</a>
+                                                        </td>
+                                                        <td>27 Apr 2024</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="paitent-details.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-2.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="paitent-details.html">Christopher Joseph</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>Stable, no change</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_report">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="#" class="link-primary">#MR3659</a></td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="lab-icon">Blood
+                                                                Cultures</a>
+                                                        </td>
+                                                        <td>10 May 2024</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="paitent-details.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-2.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="paitent-details.html">Elisa Salcedo</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>Take Good Rest</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_report">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /Medical Records Tab -->
+
+                                <!-- Prescriptions Tab -->
+                                <div class="tab-pane fade" id="prsc-tab" role="tabpanel">
+                                    <div class="custom-table">
+                                        <div class="table-responsive">
+                                            <table class="table table-center mb-0">
+                                                <thead>
+                                                    <tr>
+                                                        <th>ID</th>
+                                                        <th>Name</th>
+                                                        <th>Date</th>
+                                                        <th>Prescriped By</th>
+                                                        <th>Action</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td class="link-primary"><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#view_prescription">#P1236</a></td>
+                                                        <td>
+                                                            <a href="javascript:void(0);"
+                                                                class="lab-icon prescription">Prescription</a>
+                                                        </td>
+                                                        <td>21 Mar 2024, 10:30 AM</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Edalin Hendry</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_prescription">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="link-primary"><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#view_prescription">#P3656</a></td>
+                                                        <td>
+                                                            <a href="javascript:void(0);"
+                                                                class="lab-icon prescription">Prescription</a>
+                                                        </td>
+                                                        <td>28 Mar 2024, 11:40 AM</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">John Homes</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_prescription">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="link-primary"><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#view_prescription">#P1246</a></td>
+                                                        <td>
+                                                            <a href="javascript:void(0);"
+                                                                class="lab-icon prescription">Prescription</a>
+                                                        </td>
+                                                        <td>11 Apr 2024, 09:00 AM</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Shanta Neill</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_prescription">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="link-primary"><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#view_prescription">#P6985</a></td>
+                                                        <td>
+                                                            <a href="javascript:void(0);"
+                                                                class="lab-icon prescription">Prescription</a>
+                                                        </td>
+                                                        <td>15 Apr 2024, 02:30 PM</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Anthony Tran</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_prescription">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="link-primary"><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#view_prescription">#P3659</a></td>
+                                                        <td>
+                                                            <a href="javascript:void(0);"
+                                                                class="lab-icon prescription">Prescription</a>
+                                                        </td>
+                                                        <td>23 Apr 2024, 06:40 PM</td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Susan Lingo</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#view_prescription">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);">
+                                                                    <i class="fa fa-download"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Prescriptions Tab -->
+
+                                <!--Invoices Tab -->
+                                <div class="tab-pane fade" id="invoice-tab" role="tabpanel">
+                                    <div class="custom-table">
+                                        <div class="table-responsive">
+                                            <table class="table table-center mb-0">
+                                                <thead>
+                                                    <tr>
+                                                        <th>ID</th>
+                                                        <th>Doctor</th>
+                                                        <th>Appointment Date</th>
+                                                        <th>Booked on</th>
+                                                        <th>Amount</th>
+                                                        <th>Action</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#invoice_view"
+                                                                class="link-primary">#INV1236</a></td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Edalin Hendry</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>24 Mar 2024</td>
+                                                        <td>21 Mar 2024</td>
+                                                        <td>$300</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#invoice_view">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#invoice_view"
+                                                                class="link-primary">#NV3656</a></td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">John Homes</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>17 Mar 2024</td>
+                                                        <td>14 Mar 2024</td>
+                                                        <td>$450</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#invoice_view">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#invoice_view"
+                                                                class="link-primary">#INV1246</a></td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Shanta Neill</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>11 Mar 2024</td>
+                                                        <td>07 Mar 2024</td>
+                                                        <td>$250</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#invoice_view">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#invoice_view"
+                                                                class="link-primary">#INV6985</a></td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Anthony Tran</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>26 Feb 2024</td>
+                                                        <td>23 Feb 2024</td>
+                                                        <td>$320</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#invoice_view">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><a href="#" data-bs-toggle="modal"
+                                                                data-bs-target="#invoice_view"
+                                                                class="link-primary">#INV3659</a></td>
+                                                        <td>
+                                                            <h2 class="table-avatar">
+                                                                <a href="doctor-profile.html"
+                                                                    class="avatar avatar-sm me-2">
+                                                                    <img class="avatar-img"
+                                                                        src="https://godsownchild.com/assets/images/users/avatar-1.jpg"
+                                                                        alt="User Image">
+                                                                </a>
+                                                                <a href="doctor-profile.html">Susan Lingo</a>
+                                                            </h2>
+                                                        </td>
+                                                        <td>18 Feb 2024</td>
+                                                        <td>15 Feb 2024</td>
+                                                        <td>$480</td>
+                                                        <td>
+                                                            <div class="action-item">
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#invoice_view">
+                                                                    <i class="fa fa-link"></i>
+                                                                </a>
+                                                                <a href="javascript:void(0);" data-bs-toggle="modal"
+                                                                    data-bs-target="#delete_modal">
+                                                                    <i class="fa fa-trash"></i>
+                                                                </a>
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Invoices Tab -->
+
+                            </div>
+                            <!-- Tab Content -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade flip" id="ImageChangeModal" tabindex="-1" aria-hidden="true">
+                <button class="modal-close-button" id="modal-close-button" data-dismiss="modal" aria-label="Close"
+                    style="position: absolute;
+                top: 10px;
+                right: 10px;
+                background: none;
+                font-size: 40px;
+                font-weight:300;">
+                    <i class="fa fa-close"></i></button>
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-body p-5 text-center">
+                            <div>
+                                <h3>Change the Profile Image</h3>
+
+                                <form action="#" method="POST" class="changeProfilePic"
+                                    id="changeProfilePicForm" onsubmit="changeProfilePicAction(e)"
+                                    enctype="multipart/form-data">
+                                    <input type="hidden" name="_token" value="haG5bqER2b3gi34VTQGBHHa5WVUIWfDkAHiwoi0w" autocomplete="off">                                    <div class="profileImage">
+                                        <div class="circle">
+                                            <img class="profile-pic"
+                                                                                                src="https://godsownchild.com/assets-frontend/img/user.jpg" >
+                                        </div>
+                                        <div class="p-image">
+                                            <p for="image-section" class="custom-file-upload"
+                                                id="custom-file-upload">
+                                                Change/Update File
+                                            </p>
+                                            <input class="file-upload" type="file" accept="image/*"
+                                                style="padding-left: 90px;" name="profile_image"
+                                                id="image-section" />
+                                        </div>
+                                    </div>
+                                    <button type="submit" id="changeProfilePicBtn"
+                                        class="btn btn-primary btn-lg w-100">Update</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <footer class="footer-area">
+     <div class="footer-top ptb-70 ">
+         <div class="container-fluid">
+             <div class="row">
+                 <div class="col-lg-3 col-md-12 col-sm-12 pt-30 ps-0">
+                     <div class="footer-logo">
+                         <a href="https://godsownchild.com"><img class="width-125"
+                                 src="https://godsownchild.com/assets-frontend/img/New Goc Logo White .png" alt=""></a>
+
+                     </div>
+                     <div class="textwidget white-color pe-2">
+                         <p class="w-600 ">One Life Technology Pvt Ltd.</p>
+                         <p class="mt-0">1124 Sai Complex, 3rd Lane, ITER College Road,
+                             Bhubaneswar - 751030.</p>
+                         <ul class="address-widget mt-3">
+                             <li class="d-flex"><i class="bx bx-phone"></i>
+                                 <div class="desc">
+                                     <a href="tel:+12 345 678 999">(+91) 8220041504</a>
+                                 </div>
+                             </li>
+                             <li>
+                                 <i class="bx bx-envelope"></i>
+                                 <div class="desc">
+                                     <a href="mailto:hello@example.com">support@godsownchild.com</a>
+                                 </div>
+                             </li>
+                         </ul>
+                         <ul class="footer-social my-1 pt-1">
+                             <li>
+                                 <a href="#"><span><i class="fa fa-facebook"></i></span></a>
+                             </li>
+                             <li>
+                                 <a href="#"><span id="twitterhu"><i class="fa fa-twitter"></i></span></a>
+                             </li>
+                             <li>
+                                 <a href="#"><span><i class="fa fa-linkedin"></i></span></a>
+                             </li>
+                             <li>
+                                 <a href="#"><span><i class="fa fa-instagram"></i></span></a>
+                             </li>
+                             
+                         </ul>
+
+                     </div>
+                 </div>
+                 <div class="col-lg-2 col-md-12 col-sm-12 pt-30">
+                     <div class="footer-menu pl-50">
+                         <h3 class="footer-title">Top Links</h3>
+                         <ul class="site-map">
+                             <li><a href="https://godsownchild.com/about-us">About Us</a></li>
+                             <li><a href="https://godsownchild.com/coming-soon-page-p">Products</a></li>
+                             <li><a href="https://godsownchild.com/all-article">Articles</a></li>
+                             <li><a href="https://godsownchild.com/coming-soon-page-e">Events</a></li>
+                             <li><a href="https://godsownchild.com/downloadables">Resources</a></li>
+                             <li><a href="#">Careers</a></li>
+                         </ul>
+                     </div>
+                 </div>
+                 <div class="col-lg-2 col-md-12 col-sm-12 pt-30">
+                     <h3 class="footer-title">Collaborate</h3>
+                     <ul class="site-map">
+                         <li><a href="https://godsownchild.com/coming-soon-page-e">Join The Community
+                             </a></li>
+                         <li><a href="https://godsownchild.com/coming-soon-page-e">For Parents
+                             </a></li>
+
+                         <li><a href="https://godsownchild.com/coming-soon-page-e">For Professionals
+                             </a></li>
+                         <li><a href="https://godsownchild.com/coming-soon-page-e">For Businesses
+                             </a></li>
+                         <li><a href="https://godsownchild.com/coming-soon-page-e">Publish Stories
+                             </a></li>
+                         <li><a href="https://godsownchild.com/health-forum">Join Discussions
+                             </a></li>
+
+
+
+                     </ul>
+                 </div>
+                 <div class="col-lg-2 col-md-12 col-sm-12 pt-30">
+                     <h3 class="footer-title">Help & Support</h3>
+                     <ul class="site-map">
+                         <li><a href="#">Track Orders
+                             </a></li>
+                         <li><a href="#">Help Center
+                             </a></li>
+                         <li><a href="https://godsownchild.com/payments">Payments</a></li>
+                         <li><a href="https://godsownchild.com/cancellation-returns">Cancellation & Returns
+                             </a></li>
+                         <li><a href="#">Report Infringement
+                             </a></li>
+                         <li><a href="https://godsownchild.com/contact">Contact Us
+                             </a></li>
+
+
+                     </ul>
+                 </div>
+                 <div class="col-lg-3 col-md-12 col-sm-12 pt-30 pe-0">
+                     <h3 class="footer-title">Don't Miss Out</h3>
+                     <p class="my-3uykkl;; fs-11">Subscribe and Stay updated</p>
+                     <ul class="site-map">
+                         <div class="blog-details-right-area  ">
+                             <div class="blog-widget blog-widget2 search-widget aos-init aos-animate" data-aos="fade-up"
+                                 data-aos-duration="800">
+                                 <form class="search-form search-form1" method="POST" id="subscriptionForm">
+                                     <input type="hidden" name="_token" value="haG5bqER2b3gi34VTQGBHHa5WVUIWfDkAHiwoi0w" autocomplete="off">                                     <input type="search" id="emailInput" name="subEmail"
+                                         class="form-control form-control1" placeholder="Enter your email">
+                                     <button type="button" id="submitBtnForEmailSubscription">
+                                         <a>
+                                             <i class="fa fa-long-arrow-right"></i></a>
+                                     </button>
+                                 </form>
+                             </div>
+                         </div>
+                         <span class="text-white d-none" id="showMessage">Thank you. You have Subscribed</span>
+                         <p class="">Get inspired with tips and resources for your special needs journey!</p>
+
+                         <h3 class="got-suggestion pt-3">Got Suggestions? <a href="https://godsownchild.com/contact"
+                                 id="lets-connect">Let's Talk</a></h3>
+                     </ul>
+                 </div>
+             </div>
+         </div>
+     </div>
+     <div class="footer-bottom">
+         <div class="container-fluid">
+             <div class="row y-middle">
+                 <div class="col-lg-4 text-lg-end text-center order-last">
+
+                 </div>
+                 <div class="col-lg-8 ps-0">
+                     <div class="copyright text-lg-start text-center d-flex flex-wrap link-effect">
+                         <p class="mr-3">© 2024 GodsOwnChild - All Rights Reserved |</p>
+                         <p><a href="https://godsownchild.com/privacy">Privacy |</a></p>
+                         <p><a href="https://godsownchild.com/termconditions">Terms & Conditions |</a></p>
+                         <p><a href="https://www.quacklabs.in" target="_blank">Powered by Quacklabs</a></p>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+ </footer>
+ <!-- End Footer Area -->
+
+ <!-- Start Go Top Area -->
+ <div class="go-top">
+     <i class='bx bx-chevrons-up'></i>
+ </div>
+ <!-- End Go Top Area -->
+ <script async src="https://www.googletagmanager.com/gtag/js?id=G-FZ1TH942C5"></script>
+ <script src="https://godsownchild.com/assets-frontend/js/jquery-3.5.1.min.js"></script>
+ <script>
+     window.dataLayer = window.dataLayer || [];
+
+     function gtag() {
+         dataLayer.push(arguments);
+     }
+     gtag('js', new Date());
+
+     gtag('config', 'G-FZ1TH942C5');
+ </script>
+ <!--Start of Tawk.to Script-->
+ <script type="text/javascript">
+     var Tawk_API = Tawk_API || {},
+         Tawk_LoadStart = new Date();
+     (function() {
+         var s1 = document.createElement("script"),
+             s0 = document.getElementsByTagName("script")[0];
+         s1.async = true;
+         s1.src = 'https://embed.tawk.to/67a2fe4d825083258e102a92/1ijab2ogg';
+         s1.charset = 'UTF-8';
+         s1.setAttribute('crossorigin', '*');
+         s0.parentNode.insertBefore(s1, s0);
+     })();
+ </script>
+ <!--End of Tawk.to Script-->
+ <script>
+     function isValidEmail(email) {
+         var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+         return emailRegex.test(email);
+     }
+     $(document).ready(function() {
+         $.ajaxSetup({
+             headers: {
+                 'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+             }
+         });
+         $('#submitBtnForEmailSubscription').on('click', function(e) {
+             e.preventDefault();
+             let showMessage = $('#showMessage');
+             if ($('#emailInput').val() == "") {
+                 Snackbar.show({
+                     text: 'Please Enter Email To Subscribe',
+                     pos: 'bottom-center'
+                 });
+                 $('#emailInput').focus();
+             } else if (!isValidEmail($('#emailInput').val())) {
+                 Snackbar.show({
+                     text: 'Please Enter a Valid Email Address',
+                     pos: 'bottom-center'
+                 });
+                 $('#emailInput').focus();
+             } else {
+                 $(e.target).text("");
+                 $(e.target).attr('disabled', true);
+                 $(e.target).html(
+                     '<div class="spinner-border spinner-border-sm" role="status"></div>.'
+                 );
+                 $.ajax({
+                     url: 'https://godsownchild.com/check-email-exist',
+                     type: 'POST',
+                     data: {
+                         email: $('#emailInput').val()
+                     },
+                     success: function(response) {
+                         if (response.status == 200) {
+                             var formData = new FormData($('#subscriptionForm')[0]);
+                             $.ajax({
+                                 url: 'https://godsownchild.com/subscribe-by-email',
+                                 type: 'POST',
+                                 data: formData,
+                                 processData: false,
+                                 contentType: false,
+                                 success: function(response) {
+                                     if (response.status == 200) {
+                                         showMessage.text(
+                                                 'Thank you. You have Subscribed'
+                                             ).removeClass('d-none')
+                                             .addClass('d-block');
+                                     } else if (response.status == 300) {
+                                         showMessage.text('Try After Some Time')
+                                             .removeClass('d-none').addClass(
+                                                 'd-block');
+                                     }
+                                     setTimeout(() => showMessage.addClass(
+                                         'd-none'), 4000);
+                                     $('#emailInput').val('')
+                                     $(e.target).text("");
+                                     $(e.target).attr('disabled', false);
+                                     console.log(e.target);
+                                     $(e.target).html(`<a>
+                                             <i class="fa fa-long-arrow-right"></i></a>`);
+                                 }
+                             });
+                         } else if (response.status == 400) {
+                             showMessage.text('Email already exists').removeClass('d-none')
+                                 .addClass('d-block');
+                             setTimeout(() => showMessage.addClass('d-none'), 4000);
+                             $(e.target).attr('disabled', false);
+                             $(e.target).html(`<a>
+                                             <i class="fa fa-long-arrow-right"></i></a>`);
+                         }
+
+                     }
+                 });
+             }
+         })
+     });
+ </script>
+ <script async src="https://www.googletagmanager.com/gtag/js?id=G-FZ1TH942C5"></script>
+ <script>
+     window.dataLayer = window.dataLayer || [];
+
+     function gtag() {
+         dataLayer.push(arguments);
+     }
+     gtag('js', new Date());
+
+     gtag('config', 'G-FZ1TH942C5');
+ </script>
+    </body>
+
+<script src="https://godsownchild.com/assets-frontend/js/jquery.slim.min.js"></script>
+<!-- POPPER JS -->
+<script src="https://godsownchild.com/assets-frontend/js/popper.min.js"></script>
+<!-- BOOTSTRAP JS -->
+<script src="https://godsownchild.com/assets-frontend/js/bootstrap.min.js"></script>
+<!-- WOW JS -->
+<script src="https://godsownchild.com/assets-frontend/js/wow.min.js"></script>
+<!-- OWL CAROUSEL JS -->
+<script src="https://godsownchild.com/assets-frontend/js/owl.carousel.js"></script>
+<!-- MAGNIFIC POPUP JS -->
+<script src="https://godsownchild.com/assets-frontend/js/magnific-popup.min.js"></script>
+<!-- NICE SELECT JS -->
+<script src="https://godsownchild.com/assets-frontend/js/jquery.nice-select.min.js"></script>
+<!-- APPEAR JS -->
+<script src="https://godsownchild.com/assets-frontend/js/jquery.appear.js"></script>
+<!-- ODOMETER JS -->
+<script src="https://godsownchild.com/assets-frontend/js/odometer.min.js"></script>
+<!-- Data Aos JS -->
+<script src="https://godsownchild.com/assets-frontend/js/aos.js"></script>
+<!-- MAIN JS -->
+<script src="https://godsownchild.com/assets/js/snackbar.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/main.js"></script>
+<!-- Flatpickr calender -->
+<script src="https://godsownchild.com/assets-frontend/libs/flatpickr/flatpickr.min.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/jquery-3.5.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<!----------------------------------------------------------------- silck jas-------------------------------------- -->
+<script src="https://godsownchild.com/assets-frontend/js/slick.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/jquery.zoom.min.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/simple-notify.min.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/custom.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/sweetalert.min.js"></script>
+<script src="https://godsownchild.com/assets-frontend/js/Chart.min.js"></script>
+
+<!----------------------------------------------------------------- silck jas-------------------------------------- -->
+
+
+   
+  
+
+  
+
+</html>

@@ -1,0 +1,1 @@
+<div class="h-4 w-100 bg-red text-white">all guests</div>

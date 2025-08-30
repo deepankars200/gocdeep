@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Inner Page Design</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #2c3e50;
+            --light-gray: #f8f9fa;
+            --border-color: #e9ecef;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 500px;
+            background: url('https://via.placeholder.com/1920x800') center/cover;
+            margin-bottom: 3rem;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+            display: flex;
+            align-items: flex-end;
+            padding: 2rem;
+        }
+
+        .category-badge {
+            background: var(--accent-color);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .story-title {
+            color: white;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        /* Author Info */
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .author-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-details h4 {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .author-details p {
+            margin: 0;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+
+        .story-stats {
+            display: flex;
+            gap: 1.5rem;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+
+        .story-stats i {
+            margin-right: 0.5rem;
+        }
+
+        /* Content Section */
+        .content-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .story-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .quote-block {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-left: 4px solid var(--accent-color);
+            margin: 2rem 0;
+        }
+
+        .quote-block blockquote {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin: 0;
+            color: var(--primary-color);
+        }
+
+        .quote-block cite {
+            display: block;
+            margin-top: 1rem;
+            color: #6c757d;
+        }
+
+        /* Image Gallery */
+        .image-gallery {
+            margin: 3rem 0;
+        }
+
+        .image-gallery img {
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Tags Section */
+        .tags-section {
+            margin: 3rem 0;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--light-gray);
+            border-radius: 20px;
+            margin: 0.5rem;
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .tag:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* Author Bio Section */
+        .author-bio {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 3rem 0;
+        }
+
+        .author-bio-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .author-bio-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Related Stories */
+        .related-stories {
+            margin: 4rem 0;
+        }
+
+        .related-story-card {
+            border: none;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .related-story-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .related-story-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .related-story-card .card-body {
+            padding: 1.5rem;
+        }
+
+        .related-story-card .card-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .related-story-card .card-text {
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+
+        .read-more {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .read-more:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="container">
+                <span class="category-badge">Success Story</span>
+                <h1 class="story-title">The Journey of Overcoming Challenges and Finding Success</h1>
+                <div class="author-info">
+                    <img src="https://via.placeholder.com/60" alt="Author" class="author-image">
+                    <div class="author-details">
+                        <h4>John Doe</h4>
+                        <p>Published on Jan 1, 2024</p>
+                    </div>
+                    <div class="story-stats">
+                        <span><i class="fas fa-eye"></i> 1.2K views</span>
+                        <span><i class="fas fa-heart"></i> 234 likes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content-section">
+        <div class="story-content">
+            <p class="lead mb-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            
+            <div class="quote-block">
+                <blockquote>"Success is not final, failure is not fatal: it is the courage to continue that counts."</blockquote>
+                <cite>- Winston Churchill</cite>
+            </div>
+            
+            <h2 class="h3 mb-4">The Beginning of the Journey</h2>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            
+            <div class="image-gallery">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <img src="https://via.placeholder.com/600x400" alt="Story Image" class="img-fluid">
+                    </div>
+                    <div class="col-md-6">
+                        <img src="https://via.placeholder.com/600x400" alt="Story Image" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="h3 mb-4">Overcoming Challenges</h2>
+            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+        </div>
+
+        <!-- Tags Section -->
+        <div class="tags-section">
+            <h3 class="h4 mb-3">Tags</h3>
+            <a href="#" class="tag">Success</a>
+            <a href="#" class="tag">Inspiration</a>
+            <a href="#" class="tag">Journey</a>
+            <a href="#" class="tag">Motivation</a>
+        </div>
+
+        <!-- Author Bio Section -->
+        <div class="author-bio">
+            <div class="author-bio-header">
+                <img src="https://via.placeholder.com/100" alt="Author" class="author-bio-image">
+                <div>
+                    <h3 class="h4 mb-2">About the Author</h3>
+                    <h4 class="h5 mb-3">John Doe</h4>
+                    <p class="mb-3">Author Bio goes here. This is a brief description about the author and their expertise.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Stories Section -->
+        <div class="related-stories">
+            <h3 class="h4 mb-4">Related Stories</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card related-story-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Related Story">
+                        <div class="card-body">
+                            <h5 class="card-title">Related Story Title 1</h5>
+                            <p class="card-text">Brief description of the related story goes here...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card related-story-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Related Story">
+                        <div class="card-body">
+                            <h5 class="card-title">Related Story Title 2</h5>
+                            <p class="card-text">Brief description of the related story goes here...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card related-story-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Related Story">
+                        <div class="card-body">
+                            <h5 class="card-title">Related Story Title 3</h5>
+                            <p class="card-text">Brief description of the related story goes here...</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 

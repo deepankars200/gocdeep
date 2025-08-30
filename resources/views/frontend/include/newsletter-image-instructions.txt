@@ -1,0 +1,10 @@
+Please add an image at public/assets-frontend/img/newsletter-image.jpg with the following specifications:
+
+1. Image content: A warm, inviting photo of a family playing together or engaging in an activity
+2. Dimensions: At least 800x600 pixels
+3. Format: JPG
+4. Style: Natural lighting, warm tones
+5. Focus: Should show connection and comfort between family members
+6. Composition: Left-aligned to work well with the newsletter signup form on the right
+
+The image will be used in the newsletter signup section of the footer. 
